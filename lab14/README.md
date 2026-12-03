@@ -135,9 +135,17 @@ releases/1.0.1+2/
 - [x] All 10 tests passed
 - [x] Release APK, AAB and symbols generated
 - [ ] Real Android phone testing
-- [ ] GitHub Release published
+- [x] GitHub Release published (v1.0.1)
 
 ## Distribution
 
 The ARM64 release APK is intended for installation
 on compatible Android phones through GitHub Releases.
+
+## Download
+
+[Download Users v1.0.1+2](https://github.com/Merekezhan/Flutter_2026_Mereke/releases/tag/v1.0.1)
+
+## GitHub Release
+
+![GitHub Release](screens/screenshot_release_page.png)
