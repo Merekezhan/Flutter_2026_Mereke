@@ -1,0 +1,47 @@
+
+name: practice13
+description: Users API - Practice 14 Ship It
+publish_to: none
+# version: 1.0.0+1
+version: 1.0.1+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  package_info_plus: ^10.2.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/branding/icon.png"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#3F51B5"
+  adaptive_icon_foreground: "assets/branding/foreground.png"
+
+flutter_native_splash:
+  color: "#3F51B5"
+  image: assets/branding/splash.png
+  android: true
+  ios: true
+  web: true
+
+  android_12:
+    color: "#3F51B5"
+    image: assets/branding/splash_android12.png
